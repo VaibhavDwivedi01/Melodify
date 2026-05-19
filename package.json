@@ -1,0 +1,13 @@
+{
+  "name": "learn_complete_app",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Wrapper scripts for backend and frontend",
+  "scripts": {
+    "dev": "cd BACKEND && npm run dev",
+    "dev:frontend": "cd FRONTEND && npm run dev",
+    "build:frontend": "cd FRONTEND && npm run build",
+    "build": "npm install --prefix BACKEND && npm install --prefix FRONTEND && npm run build:frontend",
+    "start": "cd BACKEND && npm start"
+  }
+}
